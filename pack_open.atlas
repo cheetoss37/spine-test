@@ -1,0 +1,70 @@
+pack_open.png
+size:2028,1820
+filter:Linear,Linear
+pma:true
+Explosion/Layer 1
+bounds:2,1654,169,164
+offsets:435,416,1080,1080
+Explosion/Layer 2
+bounds:2,936,505,527
+offsets:308,251,1080,1080
+rotate:90
+Explosion/Layer 3
+bounds:531,815,560,572
+offsets:279,236,1080,1080
+rotate:90
+Explosion/Layer 4
+bounds:1105,683,618,632
+offsets:250,209,1080,1080
+rotate:90
+Explosion/Layer 5
+bounds:2,157,656,672
+offsets:228,191,1080,1080
+rotate:90
+Explosion/Layer 6
+bounds:676,2,679,692
+offsets:214,179,1080,1080
+rotate:90
+pack
+bounds:464,1443,375,542
+offsets:77,37,529,615
+rotate:90
+pack_lose
+bounds:1562,1303,464,515
+offsets:33,49,529,615
+pack_win
+bounds:1008,1377,441,552
+offsets:52,24,529,615
+rotate:90
+sol_coin
+bounds:173,1561,289,257
+
+pack_open_2.png
+size:1561,1533
+filter:Linear,Linear
+pma:true
+Explosion/Layer 10
+bounds:776,2,783,777
+offsets:164,135,1080,1080
+Explosion/Layer 7
+bounds:2,813,718,733
+offsets:197,155,1080,1080
+rotate:90
+Explosion/Layer 8
+bounds:737,781,751,750
+offsets:180,145,1080,1080
+Explosion/Layer 9
+bounds:2,14,772,765
+offsets:169,140,1080,1080
+
+pack_open_3.png
+size:1592,800
+filter:Linear,Linear
+pma:true
+Explosion/Layer 11
+bounds:805,2,796,785
+offsets:157,130,1080,1080
+rotate:90
+Explosion/Layer 12
+bounds:2,6,801,792
+offsets:154,126,1080,1080
